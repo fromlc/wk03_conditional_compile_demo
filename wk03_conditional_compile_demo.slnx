@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="wk03_conditional_compile_demo/wk03_conditional_compile_demo.vcxproj" />
+</Solution>
